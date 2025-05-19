@@ -141,10 +141,5 @@ Ejemplo: jefe
   - El servidor mantiene el estado global.
   - TCP para estabilidad, UDP opcional para efectos.
 
-## 4. APORTES
-
-
-
-## 5. APROBACIÓN
 
 
