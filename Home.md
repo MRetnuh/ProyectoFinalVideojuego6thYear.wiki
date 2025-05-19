@@ -19,8 +19,6 @@
   - ### 3.2 Gráficos o bocetos ilustrativos
   - ### 3.3 Mecánica del juego
   - ### 3.4 Elementos Claves
-- ## 4. APORTES
-- ## 5. APROBACIÓN
 
 ## 1. INTRODUCCIÓN
 
