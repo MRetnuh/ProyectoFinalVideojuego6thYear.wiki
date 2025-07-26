@@ -1,1 +1,1 @@
-# Complicaciones y sus soluciones
+# Problemas y sus soluciones:
