@@ -1,1 +1,4 @@
 # Problemas y sus soluciones:
+
+## Importación del proyecto
+Al inicio, tuvimos complicaciones para importar el proyecto. Conseguíamos importarlo pero no de la forma correcta y por ende no ejecutaba. No aparecía la opción de ejecutarlo como aplicación de java. Lo solucionamos mediante dos métodos: el primero fue eliminar dos líneas en dos archivos y luego refrescar el gradle. De este modo, ya podía ejecutar como aplicación de java y mostrar la interfaz. El segundo fue importarlo desde github vinculando la URL del repositorio. Tras eso, ya podíamos usar el código (y ejecutarlo de la forma correcta) y la ventaja de que para tener la versión mas reciente no había que importar de vuelta, en cambio, solo un git pull desde la terminal.
