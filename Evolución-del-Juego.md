@@ -14,12 +14,12 @@
 ### Inicio de la ejecución del código
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/94d02d68-9fd2-41fa-bd60-005de9798a71" />
 
-#### Creación de un nuevo launcher para que al iniciar el juego/código, aparezca con la pantalla completa por razones de que es mucho mas apegado a un videojuego y es mas agradable
+#### Creación de un nuevo launcher para que al iniciar el juego/código, aparezca con la pantalla completa por razones de que es mucho más apegado a un videojuego y es más agradable.
 
 ### Mapa
 <img width="1053" height="518" alt="image" src="https://github.com/user-attachments/assets/21fbda9a-7d74-463d-9462-781f1dea2c16" />
 
-#### Uso de archivos tmx creados en Tiled debido a mas profesionalismo y mayor grado de comodidad para la implementación de colisiones
+#### Uso de archivos tmx creados en Tiled debido a más profesionalismo y mayor grado de comodidad para la implementación de colisiones.
 
 ## Mecánicas
 ### Subir/bajar el volumen
