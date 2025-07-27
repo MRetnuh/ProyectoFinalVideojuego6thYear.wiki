@@ -5,3 +5,6 @@ Al inicio, tuvimos complicaciones para importar el proyecto. Conseguíamos impor
 
 ## Uso del Sprite del personaje
 Por razones desconocidas, el código no agarraba las direcciones de las imágenes, tirando como error que no existían, a pesar de que si estaban y no había ningún error gramatical. Suponemos que la carpeta donde estaban las imágenes se había creado mal. Tras crear de vuelta la carpeta, funcionaba y aparecían los sprites.
+
+## Implementación del mapa
+Ya que habíamos decidido usar Tiled para los mapas y no poner solamente imágenes estáticas de fondo, tuvimos problemas al tratar de implementar el mapa. El problema no radicaba en las líneas de código de la clase Partida donde cargábamos el mapa, sino en el archivo .tmx. Esto se debía a que el archivo requería que los tiles (pequeñas imágenes) del archivo del mapa estuvieran en el proyecto. La solución fue simplemente añadir todos esos tiles en una carpeta llamada imágenes. Con eso, el mapa funciono bien y aparecía al ejecutar el código. 
