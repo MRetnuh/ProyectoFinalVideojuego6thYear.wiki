@@ -8,3 +8,9 @@ Por razones desconocidas, el código no agarraba las direcciones de las imágene
 
 ## Implementación del mapa
 Ya que habíamos decidido usar Tiled para los mapas y no poner solamente imágenes estáticas de fondo, tuvimos problemas al tratar de implementar el mapa. El problema no radicaba en las líneas de código de la clase Partida donde cargábamos el mapa, sino en el archivo .tmx. Esto se debía a que el archivo requería que los tiles (pequeñas imágenes) del archivo del mapa estuvieran en el proyecto. La solución fue simplemente añadir todos esos tiles en una carpeta llamada imágenes. Con eso, el mapa funciono bien y aparecía al ejecutar el código. 
+
+## Interacción de Jugador con objeto "Caja"
+Una vez colocado un objeto "caja" para hacer que el cambio de personaje tuvimos problemas para entender el porque se rompía el código a la hora de golpear la caja con ataque.
+
+## Modificar los controles
+Con los controles tuvimos problemas al momento de adaptarlos con inputController ya que no sabíamos bien como se debía implementar y tuvimos problemas a la hora de adaptarlo para cuando agregamos al segundo jugador.
